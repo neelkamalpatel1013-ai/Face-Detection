@@ -1,0 +1,24 @@
+Ignore the virtual environment folder (it's huge and machine-specific)
+
+venv/
+env/
+.env
+
+Ignore compiled python files
+
+pycache/
+*.py[cod]
+
+Ignore the face database (Biometric data shouldn't be public, and binaries cause conflicts)
+
+*.pkl
+
+Ignore IDE specific settings
+
+.vscode/
+.idea/
+*.swp
+
+Ignore InsightFace model downloads (users should download them fresh)
+
+*.onnx
